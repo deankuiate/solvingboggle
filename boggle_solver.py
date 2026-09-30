@@ -1,6 +1,5 @@
 """
-name: your name
-sid: your sid
+name: dean kuiate
 
 boggle solver. finds every dictionary word you can trace through
 adjacent tiles (diagonals count) without reusing a tile.
